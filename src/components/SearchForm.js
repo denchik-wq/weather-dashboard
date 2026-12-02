@@ -19,7 +19,7 @@ export default function SearchForm({ onCitySelect }) {
   const handleSelect = (city) => 
   {
     onCitySelect(city);
-    setQuery(city.name);
+    setQuery(''); 
     setCities([]); 
   };
 
