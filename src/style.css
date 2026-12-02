@@ -1,0 +1,96 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+.app {
+  max-width: 600px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+h1 {
+  color: #2c3e50;
+  margin-bottom: 25px;
+}
+
+h2, h3 {
+  color: #34495e;
+}
+
+nav button {
+  font-size: 15px;
+  font-weight: 500;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+nav button:hover {
+  opacity: 0.9;
+}
+
+input[type="text"] {
+  padding: 10px 14px;
+  font-size: 16px;
+  border: 1px solid #ced4da;
+  border-radius: 6px;
+  outline: none;
+  width: 280px;
+  transition: border-color 0.2s;
+}
+
+input[type="text"]:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.15);
+}
+
+.weather-card {
+  background: #f1f3f5;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 350px;
+  margin: 20px auto;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  text-align: left;
+}
+
+.hourly-container {
+  display: flex;
+  overflow-x: auto;
+  gap: 10px;
+  padding-bottom: 10px;
+  margin-top: 15px;
+}
+
+.hourly-item {
+  background: #e9ecef;
+  padding: 10px;
+  border-radius: 6px;
+  min-width: 65px;
+  text-align: center;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+li:last-child {
+  border-bottom: none;
+}
